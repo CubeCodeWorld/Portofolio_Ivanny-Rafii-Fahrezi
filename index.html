@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio Website</title>
+  <meta name="description" content="Website portofolio personal profesional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-loader" id="loader">
+    <div class="loader-ring"></div>
+    <span>Loading...</span>
+  </div>
+
+  <header class="site-header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="brand">My<span>Portofolio</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">My Recent Works</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm <strong>Ivanny Rafii Fahrezi</strong></p>
+          <h2>Creative Web Developer, Digital Designer Based in Indonesia</h2>
+         
+          <h2></h2>
+          <p class="hero-desc">
+            Saya membantu membangun website modern, responsif, mudah digunakan, dan sesuai kebutuhan pengguna.
+            Template ini dapat diubah menjadi portofolio pribadi, company profile, atau landing page profesional.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn primary">Lihat Portfolio</a>
+            <a href="#about" class="btn ghost">Tentang Saya</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal delay-1">
+          <div class="profile-photo">
+            <img src="assets/ivan.png" alt="Foto profil" />
+          </div>
+          <div class="floating-card card-1">Web Design</div>
+          <div class="floating-card card-2">UI/UX</div>
+          <div class="floating-card card-3">Development</div>
+         
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container two-column">
+        <div class="section-head reveal">
+          <span class="section-label">About</span>
+          <h2>Junior Web Developer & Digital Designer</h2>
+        </div>
+        <div class="about-content reveal delay-1">
+          <p>
+           Lulusan Sistem Informasi (S.Kom) dari Universitas Pembangunan Jaya dengan pengalaman 3 tahun sebagai Web Developer. 
+           Memiliki ketertarikan kuat pada Digital Design, UI/UX, dan pengembangan website modern.
+          </p>
+          <p>
+          Sebagai Creative Web Developer & Digital Designer based in Indonesia, saya berfokus menciptakan website yang fungsional, menarik secara visual, mudah digunakan, serta mampu menjawab kebutuhan pengguna secara efektif.
+          <div class="info-list">
+            <div><span>Nama</span><strong>Ivanny Rafii Fahrezi</strong></div>
+            <div><span>No.WhatsApp</span><strong>0815-4569-4102</strong></div>
+            <div><span>Brand</span><strong>Cube Code World</strong></div>
+            <div><span>Email</span><strong>ivannyrafiif@gmail.com</strong></div>
+          </div>
+          <a href="assets/CV_Ivanny Rafii Farezi.pdf" class="btn primary small" download>Download My CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="education section soft" id="education">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="section-label">Education</span>
+          <h2>My education qualification</h2>
+        </div>
+        <article class="timeline-card reveal">
+          <div class="timeline-top">
+            <h3>Universitas Pembangunan Jaya </h3>
+            <span>2021 - 2025</span>
+          </div>
+          <h4>Sarjana Sistem Informasi (SI/S.Kom)</h4>
+          <p>
+            Saya menyelesaikan pendidikan di Universitas Pembangunan Jaya pada jurusan Sistem Informasi (S.Kom) dengan IPK 3.20. 
+            Selama studi pada tahun 2021–2025, saya berfokus pada Front-End Development, Digital Design, perancangan aplikasi, pengujian sistem, serta pengembangan website yang fungsional dan menarik secara visual.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="section-label">Experience</span>
+          <h2>My Internship Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-top">
+              <h3>SMK FADILAH</h3>
+              <span>03 Oktober - 25 November 2022</span>
+            </div>
+            <h4>Asisten Instruktur Front-End Developer</h4>
+            <p>
+              Selama magang di SMK Fadilah, saya berperan sebagai Asisten Instruktur yang bertanggung jawab membantu proses pengajaran siswa jurusan Teknik Komputer & Jaringan (TKJ). 
+              Saya memperkenalkan dasar-dasar Front-End Development kepada siswa dan membimbing mereka mempraktikkan pembuatan website sederhana menggunakan:
+            </p>
+            <ul>
+              <li>HTML,</li>
+              <li>CSS,</li>
+              <li>JavaScript (JS).</li>
+            </ul>
+            <p>
+              Dengan proyek akhir berupa pembuatan Profil Pribadi (Profile Name).
+            </p>
+          </article>
+
+          <article class="timeline-card reveal delay-1">
+            <div class="timeline-top">
+              <h3>LantunanSuci.Official</h3>
+              <span>03 Juni - 05 Oktober 2024</span>
+            </div>
+            <h4>Web Developer</h4>
+            <p>
+              Selama magang di LantunanSuci.Official, saya berperan sebagai Web Developer dengan tanggung jawab dalam pengembangan dan pemeliharaan website perusahaan seperti:
+            </p>
+            <ul>
+              <li>Membuat Company Profile sebagai media informasi perusahaan</li>
+              <li>Mebuat sistem manajemen jadwal kegiatan</li>
+              <li>Membuat serta memperbaiki fitur front-end</li>
+              <li>Mengoptimalkan tampilan agar responsif di berbagai perangkat</li>
+              <li>Mengembangkan dan memelihara website perusahaan</li>
+            </ul>
+            <p>‎ </p>
+            <p>
+              Teknologi bahasa yang digunakan:
+            </p>
+              <ul>
+              <li>HTML (struktur konten)</li>
+              <li>CSS/SCSS (tampilan dan layout)</li>
+              <li>PHP (pengolahan data dan logika server)</li>
+              <li>MySQL (penyimpanan database)</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal delay-1">
+            <div class="timeline-top">
+              <h3>Univ. Pembangunan Jaya | Unit Teknologi Informasi dan Komunikasi (TIK)</h3>
+              <span>01 April - 30 April 2025</span>
+            </div>
+            <h4>Quality Assurance (QA)</h4>
+            <p>
+              Selama magang di Universitas Pembangunan Jaya pada Unit Teknologi Informasi dan Komunikasi (TIK), saya bertugas sebagai Quality Assurance (QA) dengan peran utama sebagai Application Tester yang mencakup:
+            </p>
+            <ul>
+              <li>Melakukan pengujian pada Aplikasi e-Office Modul Mahasiswa</li>
+              <li>Memastikan setiap fitur berjalan sesuai kebutuhan pengguna</li>
+              <li>Mengidentifikasi bug dan mencatat hasil pengujian secara terstruktur</li>
+              <li>Memberikan laporan hasil testing untuk mendukung proses perbaikan sistem</li>
+              <li>Menggunakan metode Black Box Testing dan dokumentasi laporan menggunakan Microsoft Excel</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section soft">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="section-label">Experience</span>
+          <h2>My Real Work Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-top">
+              <h3>PT.Sigma Teknologi Jaya</h3>
+              <span>05 Januari 2024 - 26 Juni 2025</span>
+            </div>
+            <h4>Web Developer</h4>
+            <p>
+              Berperan sebagai bagian dari tim pengembangan di Sigma Teknologi Jaya dalam membangun dan mengembangkan aplikasi berbasis web menggunakan PHP (framework Laravel dan CodeIgniter), serta teknologi modern seperti Node.js dan React. 
+              Bertanggung jawab dalam implementasi fitur, debugging, dan optimasi performa aplikasi, serta berkolaborasi dengan tim untuk memastikan kualitas sistem, kesesuaian dengan kebutuhan proyek, dan penyelesaian sesuai timeline.
+            </p>
+          </article>
+
+          <article class="timeline-card reveal delay-1">
+            <div class="timeline-top">
+              <h3>Karya Prima</h3>
+              <span>04 Agustus - 30 November 2025</span>
+            </div>
+            <h4>Web & Digital Admin</h4>
+            <p>
+              Selama bekerja di Karya Prima, saya bertugas sebagai Web Developer & Digital Admin yang mengembangkan website Company Profile dan sistem web seperti absensi, keuangan digital, serta manajemen proyek. Saya juga menangani pemasaran digital melalui Google Maps, OLX, dan Instagram untuk meningkatkan visibilitas perusahaan.
+            </p>
+            <p>
+              Pencapaian & Kontribusi:
+            </p>
+              <ul>
+              <li>Merancang dan mengembangkan website Company Profile perusahaan</li>
+              <li>Membangun sistem aplikasi berbasis web untuk absensi, keuangan, dan manajemen proyek</li>
+              <li>Mengoptimalkan eksposur perusahaan melalui promosi digital multi-platform.</li>
+            </ul>
+          </article>
+
+            <article class="timeline-card reveal delay-1">
+            <div class="timeline-top">
+              <h3>Alexandria School & VISERA Kids Furniture</h3>
+              <span> 3 Desember 2025 – 1 Mei 2026</span>
+            </div>
+            <h4>Guru Inval (TIK) & Media Teknologi Modern</h4>
+            <p>
+              Menjalankan peran sebagai guru pengganti (TIK) dengan memberikan pembelajaran dasar teknologi dan pemrograman (HTML) kepada siswa. Selain itu, bertanggung jawab dalam pengelolaan media digital dan konten, termasuk perencanaan, produksi, serta pengelolaan konten berbasis target. 
+              Berkontribusi dalam menjaga konsistensi komunikasi digital serta mendukung pencapaian tujuan pemasaran melalui optimalisasi platform digital.
+            </p>
+            <p>
+              Pencapaian & Kontribusi:
+            </p>
+              <ul>
+              <li>Mengajar dasar-dasar teknologi dan pemrograman (HTML) kepada siswa</li>
+              <li>Menyusun dan menyampaikan materi pembelajaran TIK secara terstruktur</li>
+              <li>Mengelola media digital dan konten, mulai dari perencanaan hingga produksi</li>
+              <li>Mengembangkan konten berbasis target untuk mendukung performa media digital</li>
+              <li>Menjaga konsistensi komunikasi dan mendukung strategi pemasaran melalui platform digital</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  <section class="skills section" id="skills">
+  <div class="container">
+    
+    <div class="section-title reveal">
+      <span class="section-label">Skills</span>
+      <h2>My expertise skills</h2>
+    </div>
+
+    <div class="skill-grid">
+      <div class="skill-card reveal" data-percent="80">
+        <div class="skill-icon">
+          <i class="devicon-wordpress-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>WordPress</p>
+      </div>
+
+
+      <div class="skill-card reveal" data-percent="81">
+        <div class="skill-icon">
+          <i class="devicon-figma-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>Figma</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="85">
+        <div class="skill-icon">
+          <i class="devicon-photoshop-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>UI Design</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="80">
+        <div class="skill-icon">
+          <i class="devicon-javascript-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>JavaScript</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="94">
+        <div class="skill-icon">
+          <i class="devicon-html5-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>HTML & CSS</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="90">
+        <div class="skill-icon">
+          <i class="devicon-php-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>PHP</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="80">
+        <div class="skill-icon">
+          <i class="devicon-mysql-plain"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>MySQL</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="65">
+        <div class="skill-icon">
+          <i class="devicon-react-original"></i>
+        </div>
+        <span class="skill-number">0%</span>
+        <p>React</p>
+      </div>
+
+      <div class="skill-card reveal" data-percent="75">
+  <div class="skill-icon">
+    <i class="devicon-canva-original"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Canva</p>
+</div>
+
+<div class="skill-card reveal" data-percent="80">
+  <div class="skill-icon">
+    <i class="devicon-tailwindcss-original"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Tailwind CSS</p>
+</div>
+
+<div class="skill-card reveal" data-percent="75">
+  <div class="skill-icon">
+    <i class="fa-brands fa-elementor"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Elementor</p>
+</div>
+
+<div class="skill-card reveal" data-percent="85">
+  <div class="skill-icon">
+    <i class="devicon-sketch-line"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Sketch</p>
+</div>
+
+<div class="skill-card reveal" data-percent="70">
+  <div class="skill-icon">
+    <i class="devicon-java-plain"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Java</p>
+</div>
+
+<div class="skill-card reveal" data-percent="60">
+  <div class="skill-icon">
+    <i class="devicon-python-plain"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Python</p>
+</div>
+
+<div class="skill-card reveal" data-percent="65">
+  <div class="skill-icon">
+    <i class="devicon-nodejs-plain"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>Node.js</p>
+</div>
+
+<div class="skill-card reveal" data-percent="68">
+  <div class="skill-icon">
+    <i class="fa-solid fa-clipboard-check"></i>
+  </div>
+  <span class="skill-number">0%</span>
+  <p>QA Testing</p>
+</div>
+
+  </div>
+</section>
+
+ 
+<section class="portfolio section soft" id="portfolio">
+  <div class="container">
+
+    <div class="portfolio-header reveal">
+      <div>
+        <span class="section-label">Portfolio</span>
+        <h2>My Recent Works</h2>
+      </div>
+
+      <div class="portfolio-controls">
+        <button class="portfolio-btn" id="prevWork" aria-label="Geser kiri">←</button>
+        <button class="portfolio-btn" id="nextWork" aria-label="Geser kanan">→</button>
+      </div>
+    </div>
+
+    <div class="work-carousel reveal" id="workCarousel">
+
+      <article class="work-card">
+        <div class="work-image">
+          <img src="assets/works/Porto1.png" alt="Company Profile Website">
+        </div>
+        <div class="work-body">
+          <span>Web Design</span>
+          <h3>Company Profile Website</h3>
+          <p>Desain website modern untuk kebutuhan profil perusahaan dan branding digital.</p>
+          <a href="https://cubecodeworld.github.io/dp_INTERIOR/">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-image">
+          <img src="assets/works/Porto2.png" alt="Responsive Website">
+        </div>
+        <div class="work-body">
+          <span>Web Development</span>
+          <h3>Responsive Website</h3>
+          <p>Pengembangan website responsif menggunakan HTML, CSS, JavaScript, dan PHP.</p>
+          <a href="https://cubecodeworld.github.io/Website-Berkah-Rolling-Door-Indutsri-Kosntruksi/xxxx">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-image">
+          <img src="assets/works/project-3.jpg" alt="Dashboard Interface">
+        </div>
+        <div class="work-body">
+          <span>UI/UX Design</span>
+          <h3>Dashboard Interface</h3>
+          <p>Perancangan tampilan dashboard yang clean, informatif, dan mudah digunakan.</p>
+          <a href="#">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-image">
+          <img src="assets/works/project-4.jpg" alt="Creative Visual Design">
+        </div>
+        <div class="work-body">
+          <span>Digital Design</span>
+          <h3>Creative Visual Design</h3>
+          <p>Pembuatan desain digital untuk kebutuhan konten, branding, dan media promosi.</p>
+          <a href="#">View Project →</a>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-image">
+          <img src="assets/works/project-5.jpg" alt="Web-Based Information System">
+        </div>
+        <div class="work-body">
+          <span>System Design</span>
+          <h3>Web-Based Information System</h3>
+          <p>Perancangan dan pengembangan sistem berbasis web untuk kebutuhan operasional.</p>
+          <a href="#">View Project →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <section class="contact section" id="contact">
+      <div class="container contact-card reveal">
+        <div>
+          <span class="section-label">Contact</span>
+          <h2>Siap bekerja sama?</h2>
+          <p>Hubungi saya untuk kebutuhan website, dashboard, sistem informasi, atau profil digital profesional.</p>
+        </div>
+        <a href="https://api.whatsapp.com/send/?phone=6281545694102&text&type=phone_number&app_absent=0" class="btn primary">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Nama Brand, All rights reserved.</p>
+      <p>Created with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
